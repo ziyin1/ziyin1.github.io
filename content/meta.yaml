@@ -1,0 +1,53 @@
+name:
+  zh: 殷子
+  en: Zi Yin
+
+tagline:
+  zh: 我想知道智能的本质是什么。造系统、造机器人、尝试造出通用人工智能（AGI），对我来说都是回答这个问题的手段。
+  en: I want to understand the nature of intelligence. Building systems, robots, and working toward AGI are my ways of getting closer to an answer.
+
+subtitle:
+  zh: 清华大学心理与认知科学系博士
+  en: Ph.D., Department of Psychological and Cognitive Sciences, Tsinghua University
+
+status:
+  zh: 清华大学 · 北京
+  en: Tsinghua University · Beijing
+
+bio:
+  zh:
+    - 2026 年博士毕业于清华大学心理与认知科学系，2024 年曾作为访问学生研究员（Visiting Student Researcher）赴斯坦福大学心理系 LangCog Lab（Michael C. Frank 教授组）访问。此前在电子信息、车辆工程与清华计算机系受过工程和视觉研究训练。
+    - 我习惯通过“亲手造出来”去逼近答案：平时一边做生物视觉皮层闭环建模、人机推理差异与大模型评测，一边自己搭支撑实验的底层系统——从硬件电路、多节点 GPU 集群，到模块化机器人平台和定制算子。
+  en:
+    - I completed my Ph.D. in the Department of Psychological and Cognitive Sciences at Tsinghua University (2026), and visited the LangCog Lab (Prof. Michael C. Frank) at Stanford University in 2024 as a Visiting Student Researcher (VSR). Earlier, I trained across electronic engineering, robotics, and computer vision at Tsinghua CS.
+    - I prefer to understand things by building them—working on closed-loop biological visual cortex modeling, human-AI reasoning divergence, and LLM evaluation while building the underlying stack myself, from circuits and multi-node GPU clusters to modular robot platforms and custom GPU kernels.
+
+metrics: []
+
+avatar: /assets/me.jpg
+
+links:
+  - id: email
+    label:
+      zh: 邮箱
+      en: Email
+    value: myinzi123@gmail.com
+    href: mailto:myinzi123@gmail.com
+  - id: github
+    label:
+      zh: GitHub
+      en: GitHub
+    value: aod321
+    href: https://github.com/aod321
+  - id: scholar
+    label:
+      zh: Google Scholar
+      en: Google Scholar
+    value: Zi Yin
+    href: https://scholar.google.com/citations?user=HfH4qQoAAAAJ
+  - id: blog
+    label:
+      zh: 旧博客
+      en: Archive Blog
+    value: blog.yinzi.me
+    href: https://blog.yinzi.me

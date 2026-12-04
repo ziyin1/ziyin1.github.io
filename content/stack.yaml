@@ -1,0 +1,268 @@
+- id: silicon-hardware
+  code: "01"
+  name:
+    zh: 硬件与嵌入式系统
+    en: Hardware & Embedded Systems
+  subtitle:
+    zh: FPGA 驱动、电路设计、激光雷达硬件实习与嵌入式 Linux
+    en: FPGA drivers, PCB design, LiDAR hardware internship, and embedded Linux
+  items:
+    - id: lidar-hardware
+      title:
+        zh: 探维科技激光雷达硬件部实习
+        en: LiDAR Hardware Engineering Intern, Tsinghua Tanway
+      period: "2018.09 – 2019.01"
+      summary:
+        zh: 在激光雷达硬件部门参与电源与电机驱动电路设计、APD 的 FPGA 驱动开发，并编写 16 线激光雷达 C++ SDK 及 ROS 雷达仿真器。
+        en: Worked on power supply and motor driver design, FPGA drivers for APDs, a C++ SDK for 16-beam LiDAR, and a ROS LiDAR simulator.
+      tags: ["FPGA", "C++ SDK", "ROS", "LiDAR"]
+      links:
+        - label: "ML16SDK_AutoBuild"
+          href: "https://github.com/aod321/ML16SDK_AutoBuild"
+    - id: custom-sbc-kernel
+      title:
+        zh: 电路设计、嵌入式 Linux 内核定制与驱动开发
+        en: PCB Design, Embedded Linux Kernel & Driver Customization
+      period: "2015 – 2020"
+      summary:
+        zh: 使用 Cadence Allegro / Altium Designer 设计过嵌入式开发板与外设电路，并在 ARM / MIPS 平台上定制编译嵌入式 Linux / OpenWrt 内核与驱动。
+        en: Designed embedded boards using Cadence Allegro / Altium Designer and customized Linux / OpenWrt kernels and device drivers for ARM and MIPS targets.
+      tags: ["PCB", "Embedded Linux", "OpenWrt", "RTOS", "ARM / MIPS"]
+    - id: fpga-brain
+      title:
+        zh: 基于 FPGA 的脉冲视觉皮层硬件原型（探索中）
+        en: FPGA Hardware Prototype for Spiking Visual Cortex (Ongoing)
+      period: "2026"
+      summary:
+        zh: 尝试使用 Vitis HLS 将脉冲视觉网络映射到 Xilinx ZU7EV FPGA，探索低时延视觉—运动闭环的硬件实现可能。
+        en: Exploring Vitis HLS mapping of spiking visual networks onto Xilinx ZU7EV FPGA for low-latency sensorimotor loops.
+      tags: ["Xilinx ZU7EV", "Vitis HLS", "FPGA"]
+
+- id: robotics-embodiment
+  code: "02"
+  name:
+    zh: 机器人本体与控制
+    en: Robotics & Mechatronics
+  subtitle:
+    zh: 模块化机器人平台 RAPID、自研关节与多构型真机实验
+    en: RAPID modular platform, custom actuators, and real-robot systems
+  items:
+    - id: rapid-platform
+      title:
+        zh: RAPID 与 FeasibleCap
+        en: RAPID & FeasibleCap
+      period: "2025 – 2026"
+      summary:
+        zh: 设计可重构模块化机器人平台 RAPID（传感器热插拔自动配置，RSS 2026 Workshop）与野外示教采集约束引导工具 FeasibleCap（arXiv:2603.07580），并配套开发了 iPhoneVIO 视觉惯性采数管线。
+        en: Built RAPID (RSS 2026 Workshop) for hot-plug modular robot iteration, FeasibleCap (arXiv:2603.07580) for in-the-wild demonstration capture, and iPhoneVIO data pipelines.
+      tags: ["RAPID", "FeasibleCap", "iPhoneVIO", "LeRobot"]
+      links:
+        - label: "rapid-kit.github.io"
+          href: "https://rapid-kit.github.io/"
+        - label: "rapid"
+          href: "https://github.com/aod321/rapid"
+        - label: "rapid_driver"
+          href: "https://github.com/aod321/rapid_driver"
+        - label: "FeasibleCap"
+          href: "https://github.com/aod321/FeasibleCap"
+    - id: custom-actuators-robots
+      title:
+        zh: 自研关节驱动与多构型机器人搭建
+        en: Custom Actuators & Multi-Morphology Robot Prototypes
+      period: "2023 – 2025"
+      summary:
+        zh: 围绕桌面级机械臂实验需求，完成无刷电机绕制、FOC 驱动固件与驱动板设计、CAN 关节模组及摆线减速器 3D 打印；搭建过多种机械臂与移动底盘真机，跑通主从遥操作与扩散策略闭环。
+        en: Built custom motors, FOC driver boards, CAN joint modules, and multiple manipulator/mobile robot prototypes with teleoperation and diffusion-policy control loops.
+      tags: ["FOC", "CAN Bus", "STM32", "SolidWorks", "Teleoperation"]
+      links:
+        - label: "diffusion_policy_realman"
+          href: "https://github.com/aod321/diffusion_policy_realman"
+    - id: forestry-slam-robot
+      title:
+        zh: 3D 点云 SLAM 履带测绘机器人与校园无人车
+        en: 3D LiDAR SLAM Mapping Robot & Campus Autonomous Car
+      period: "2017 – 2019"
+      summary:
+        zh: 硕士期间开发基于 3D 点云 SLAM 的履带式林草测绘机器人（获 2019 全国林业和草原机器人大赛第一名）；本科期间在 BCM2837 ARM 板上用 C++ 交叉编译部署改版 MobileNet v1 跑通校园操场自主循迹小车。
+        en: Developed a 3D point-cloud SLAM tracked robot (1st Place, 2019 National Forestry & Grassland Robot Competition) and an ARM-deployed C++ MobileNet self-driving car during undergrad.
+      tags: ["3D SLAM", "ROS", "C++", "ARM"]
+
+- id: infra-systems
+  code: "03"
+  name:
+    zh: 集群、存储与底层系统
+    en: Clusters, Storage & Systems
+  subtitle:
+    zh: 实验室 GPU 集群建设、分布式存储维护与 AI 开发工具链
+    en: Lab GPU cluster architecture, distributed storage, and AI engineering tools
+  items:
+    - id: thbi-hpc-cluster
+      title:
+        zh: 实验室多节点 GPU 集群与容器化调度平台
+        en: Multi-Node GPU Cluster & Containerized HPC Platform
+      period: "2021 – 2025"
+      summary:
+        zh: 负责搭建并维护 30 余台设备（含 100 张 NVIDIA A40）的计算与存储基础设施，配置 IB / NVLink 互联与 BeeGFS 分布式存储，落地 Kubernetes 与 Slurm + Singularity 两套容器化多用户管理方案，支持 MPI 与 Ray。
+        en: Built and maintained a 30+ node (100× A40) HPC cluster with IB/NVLink, BeeGFS distributed storage, and both Kubernetes and Slurm + Singularity scheduling with MPI/Ray support.
+      tags: ["HPC", "InfiniBand", "BeeGFS", "Kubernetes", "Slurm", "Ray / MPI"]
+    - id: beegfs-vllm-customization
+      title:
+        zh: BeeGFS 内核模块适配与 vLLM 定制
+        en: BeeGFS Kernel Patching & vLLM Customization
+      period: "2023 – 2026"
+      summary:
+        zh: 为集群升级后的新版 Linux 内核维护 BeeGFS 客户端模块补丁；围绕实验需求阅读并定制 vLLM 推理调度与显存相关代码。
+        en: Maintained BeeGFS client kernel-module patches for newer Linux kernels and customized vLLM scheduling/memory internals for research workloads.
+      tags: ["BeeGFS", "Linux Kernel", "vLLM", "GPU Systems"]
+    - id: ai-engineering-tooling
+      title:
+        zh: AI 编程代理工具链与科研协作规范
+        en: AI Coding-Agent Tooling & Research Conventions
+      period: "2025 – 2026"
+      summary:
+        zh: 开发终端交互式代理桥接工具 agent-tui-bridge（驱动 Claude Code 与 Codex CLI 会话），并整理了面向 AI 编程协作的科研工作约定（research-collaboration）。
+        en: Built agent-tui-bridge to drive interactive Claude Code and Codex CLI sessions, and documented working conventions for agent-assisted scientific research (research-collaboration).
+      tags: ["Multi-Agent", "Claude Code / Codex", "Developer Tooling"]
+      links:
+        - label: "agent-tui-bridge"
+          href: "https://github.com/aod321/agent-tui-bridge"
+        - label: "research-collaboration"
+          href: "https://github.com/aod321/research-collaboration"
+
+- id: kernels-simulation
+  code: "04"
+  name:
+    zh: 仿真引擎与高性能计算
+    en: Simulation & High-Performance Computing
+  subtitle:
+    zh: 开放世界强化学习仿真平台与生物神经网络 GPU 加速
+    en: Open-ended RL simulation platforms and GPU kernels for computational neuroscience
+  items:
+    - id: xland-dmenvrpc
+      title:
+        zh: Unity3D dm_env_rpc 服务端与智能体—环境协同演化复现
+        en: Unity3D dm_env_rpc Server & Agent-Environment Co-Evolution
+      period: "2021 – 2023"
+      summary:
+        zh: 在 Unity3D 中独立实现 DeepMind 论文所述的 dm_env_rpc 多世界多智能体服务端（性能对齐论文单实例指标），结合 WFC 程序化地图生成复现 XLand 协同演化流程并接入 Ray RLlib / PPO。
+        en: Independently reimplemented DeepMind's multi-world, multi-agent Unity3D dm_env_rpc server (matching published throughput) and WFC-based XLand co-evolution with Ray RLlib/PPO.
+      tags: ["Unity3D", "gRPC / dm_env_rpc", "XLand", "WFC", "Ray RLlib"]
+      links:
+        - label: "AgentEnvCoEvolution"
+          href: "https://github.com/aod321/AgentEnvCoEvolution"
+        - label: "GRPCServer"
+          href: "https://github.com/aod321/GRPCServer"
+        - label: "xland_fastwfc"
+          href: "https://github.com/aod321/xland_fastwfc"
+    - id: v1-glif-kernels
+      title:
+        zh: 大规模脉冲视觉皮层 GPU 仿真算子（论文准备中）
+        en: GPU Simulation Kernels for Large-Scale Spiking Visual Cortex (In Prep)
+      period: "2026"
+      summary:
+        zh: 面向大规模 Allen V1 GLIF3 生物视觉网络，分别实现了可微 JAX 参考后端与基于 GPU 存储层级优化的定制 CUDA 内核，满足闭环强化学习与实时仿真需求（细节随论文公开发布）。
+        en: Implemented a differentiable JAX backend and custom GPU-memory-optimized CUDA kernels for large-scale Allen V1 GLIF3 networks to support closed-loop RL simulation (details to follow preprint).
+      tags: ["CUDA", "JAX", "Spiking Neural Networks"]
+
+- id: llm-embodied-safety
+  code: "05"
+  name:
+    zh: 大模型、智能体与安全
+    en: LLMs, Agents & Safety
+  subtitle:
+    zh: 编程智能体实习、科研图表智能体、具身策略与安全研究
+    en: Coding agent internship, scientific figure agents, embodied policies, and safety
+  items:
+    - id: zhipu-codegeex
+      title:
+        zh: 智谱 AI（CodeGeeX 编程智能体组）研究实习
+        en: Research Intern, Coding Agent Team (CodeGeeX), Zhipu AI
+      period: "2023.12 – 2024.02"
+      summary:
+        zh: 研究如何利用用户“采纳/重写”等隐式交互信号建模个性化编程偏好，探讨以广义 RAG 作为 External Memory 补充模型权重，并针对代码生成中客观对错与主观风格交织的难点设计 Reward Model 评测方案。
+        en: Investigated implicit behavioral signals (accept/rewrite) for personalized code completion, framed RAG as complementary external memory, and designed a structured evaluation scheme for Code Reward Models.
+      tags: ["CodeGeeX", "Coding Agent", "Reward Model", "External Memory"]
+    - id: scifig-agent
+      title:
+        zh: SciFig：可编辑科研图表自动生成智能体
+        en: "SciFig: Automating Editable Figure Generation for Scientific Papers"
+      period: "2025 – 2026"
+      summary:
+        zh: 与 JHU、Amazon 研究者合作（共同一作），微调 Qwen 模型构建支持空间约束编排的可编辑学术图表生成 Agent（arXiv:2601.04390）。
+        en: Co-first author (with researchers at JHU & Amazon) on a fine-tuned Qwen agent for generating editable, spatially constrained scientific paper figures (arXiv:2601.04390).
+      tags: ["Qwen", "Multimodal Agent", "arXiv:2601.04390"]
+      links:
+        - label: "arXiv:2601.04390"
+          href: "https://arxiv.org/abs/2601.04390"
+    - id: tako-safety-sae
+      title:
+        zh: TAKO 具身安全、多模态 VLA 与 SAE 可解释性
+        en: TAKO Embodied Safety, Multimodal VLAs & SAE Interpretability
+      period: "2024 – 2026"
+      summary:
+        zh: 负责 TAKO（arXiv:2606.10371，共同一作），研究机器人扩散策略的测试时实时对抗接管；同期探索了多模态 VLA、世界模型训练及大语言模型稀疏自编码器（SAE）可解释性。
+        en: Project lead and co-first author on TAKO (arXiv:2606.10371) studying test-time takeover of robotic diffusion policies; also explored multimodal VLA/world-model training and LLM SAE interpretability.
+      tags: ["Diffusion Policy Safety", "VLA", "World Models", "SAE"]
+      links:
+        - label: "arXiv:2606.10371"
+          href: "https://arxiv.org/abs/2606.10371"
+    - id: stn-icnn-cv
+      title:
+        zh: 脑启发人脸解析网络 STN-iCNN
+        en: Brain-Inspired Face Parsing Network (STN-iCNN)
+      period: "2019 – 2021"
+      summary:
+        zh: 硕士在清华计算机系胡晓林课题组（THBI）完成，受视觉反馈通路启发设计双通道互联卷积网络，面向遮挡人脸解析与车载驾驶员疲劳监测，一作发表于 Cognitive Neurodynamics（2021）。
+        en: Designed a feedback-inspired interlinked CNN at Tsinghua CS (Prof. Xiaolin Hu) for occluded face parsing and driver fatigue monitoring (Cognitive Neurodynamics, 2021, 1st author).
+      tags: ["Computer Vision", "Face Parsing", "Autonomous Driving"]
+      links:
+        - label: "STN-iCNN"
+          href: "https://github.com/aod321/STN-iCNN"
+
+- id: brain-cognition
+  code: "06"
+  name:
+    zh: 认知科学、发展与心理学交叉
+    en: Cognitive Science & Psychology
+  subtitle:
+    zh: 斯坦福第一视角发展数据、人机物理推理分歧与大模型认知评测
+    en: Stanford egocentric developmental data, physical reasoning divergence, and LLM cognitive evaluation
+  items:
+    - id: stanford-egocentric-pose
+      title:
+        zh: 斯坦福访问研究：BabyView 婴幼儿第一视角数据与多模态对齐
+        en: "Stanford Visiting Research: BabyView Egocentric Dataset & Multimodal Alignment"
+      period: "2024.02 – 2024.08"
+      summary:
+        zh: 访问斯坦福大学心理系 LangCog Lab（Michael C. Frank 教授组）期间，参与高清婴幼儿日常第一视角视频数据集 BabyView（CCN 2025），并合作使用多模态大模型分析婴幼儿视觉与语言经验的对齐关系（arXiv:2511.18824）。
+        en: Contributed to the BabyView high-resolution infant egocentric video dataset (CCN 2025) at Stanford LangCog Lab (Prof. Michael C. Frank) and co-authored a multimodal LM study on infant visual-linguistic alignment (arXiv:2511.18824).
+      tags: ["Stanford", "BabyView", "CCN 2025", "Egocentric Vision", "Developmental Science"]
+      links:
+        - label: "BabyView (CCN 2025)"
+          href: "https://openreview.net/forum?id=bbv4CA2noZ"
+        - label: "arXiv:2511.18824"
+          href: "https://arxiv.org/abs/2511.18824"
+    - id: eccv-physical-reasoning
+      title:
+        zh: 视频物理推理中的人机策略差异与认知实验平台
+        en: Model-Human Divergence in Physical Reasoning & Cognitive Research Tools
+      period: "2022 – 2026"
+      summary:
+        zh: 合作发表 ECCV 2026，分析视频模型与人类在物理推理底层策略上的差异；参与猕猴神经影像预处理框架 Brainana（Nature Methods 在审）；在实验室期间开发过 VR 导航实验与 Unity3D/WebGL 在线儿童行为实验平台。
+        en: Co-authored ECCV 2026 analyzing model-human divergence in video physical reasoning; contributed to Brainana (under review at Nature Methods); built VR and Unity3D/WebGL behavioral experiment platforms.
+      tags: ["ECCV 2026", "Physical Reasoning", "Brainana", "VR / WebGL"]
+      links:
+        - label: "brainana"
+          href: "https://github.com/xingyu-liu/brainana"
+    - id: llm-psychology-tom
+      title:
+        zh: 大语言模型的情绪智力与心理学视角分析
+        en: Psychological Perspectives on Large Language Models
+      period: "2023"
+      summary:
+        zh: 合作发表大语言模型情绪智力评估（Journal of Pacific Rim Psychology, 2023），并一作撰写从精神分析视角审视大模型对齐边界的预印本（arXiv:2311.08487）。
+        en: Co-authored an evaluation of LLM emotional intelligence (2023) and first-authored a psychoanalytic perspective on LLM alignment (arXiv:2311.08487).
+      tags: ["LLM Evaluation", "Alignment", "Psychology"]
+      links:
+        - label: "arXiv:2311.08487"
+          href: "https://arxiv.org/abs/2311.08487"

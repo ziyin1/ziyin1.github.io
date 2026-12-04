@@ -1,0 +1,220 @@
+- id: thesis-neuromouse-2026
+  status: preprint
+  lead: true
+  year: 2026
+  title: "Dual-Pathway Modeling of a Neuro-Biomimetic Mouse Visual Cortex and Sensorimotor Computation"
+  authors: "Zi Yin (Advisor: J. Liu)"
+  venue: "Ph.D. Dissertation, Tsinghua University (2026) · Two Manuscripts in Preparation"
+  role: "Ph.D. Dissertation"
+  highlight:
+    zh: 博士学位论文核心工作：生物视觉皮层高速仿真、闭环导航与分布外零样本泛化研究（正在整理为两篇独立主论文）
+    en: Doctoral dissertation core work on real-time biological visual cortex simulation, closed-loop navigation, and zero-shot OOD generalization (two manuscripts in preparation)
+  links:
+    - label: "Preview"
+      href: "#/projects/neuromouse"
+
+- id: rapid-rss2026
+  status: published
+  lead: true
+  year: 2026
+  title: "RAPID: Reconfigurable, Adaptive Platform for Iterative Design"
+  authors: "Zi Yin, F. Li, S. Zheng, J. Liu"
+  venue: "RSS 2026 Workshop (Human-centric Mobile Manipulation)"
+  role: "First Author"
+  highlight:
+    zh: 主导核心理念、全栈软硬件实现与论文框架；可重构模块化机器人平台，传感器热插拔自动配置
+    en: Initiated core design, full-stack hardware/software implementation, and paper framing; reconfigurable modular robotics platform with hot-plug auto-configuration
+  links:
+    - label: "OpenReview"
+      href: "https://openreview.net/forum?id=DVcvuy1GCW"
+    - label: "arXiv:2602.06653"
+      href: "https://arxiv.org/abs/2602.06653"
+    - label: "Website"
+      href: "https://rapid-kit.github.io/"
+
+- id: tako-2026
+  status: preprint
+  lead: true
+  year: 2026
+  title: "Test-time Adversarial Takeover: A Real-time Hijacking Interface against Robotic Diffusion Policies"
+  authors: "Zi Yin, P. Chai, S. Huang, Z. Hu"
+  venue: "ICLR 2027 Under Review · arXiv:2606.10371"
+  role: "Project Lead & Co-First"
+  highlight:
+    zh: 通用视觉扰动实时接管机器人扩散策略，覆盖仿真与真机 4 类控制任务
+    en: Real-time adversarial takeover of robotic diffusion policies across 4 sim and real-robot tasks
+  links:
+    - label: "Website"
+      href: "https://tako-attack.github.io/"
+    - label: "arXiv:2606.10371"
+      href: "https://arxiv.org/abs/2606.10371"
+
+- id: feasiblecap-2026
+  status: preprint
+  lead: true
+  year: 2026
+  title: "FeasibleCap: Real-Time Embodiment Constraint Guidance for In-the-Wild Robot Demonstration Collection"
+  authors: "Zi Yin, F. Li, Y. Gui, J. Liu"
+  venue: "arXiv:2603.07580, 2026"
+  role: "First Author"
+  highlight:
+    zh: 野外机器人示教采集中的实时具身可行性约束引导
+    en: Real-time embodiment constraint guidance for in-the-wild demonstration collection
+  links:
+    - label: "arXiv:2603.07580"
+      href: "https://arxiv.org/abs/2603.07580"
+    - label: "Code"
+      href: "https://github.com/aod321/FeasibleCap"
+
+- id: scifig-2026
+  status: preprint
+  lead: true
+  year: 2026
+  title: "SciFig: Towards Automating Editable Figure Generation for Scientific Papers"
+  authors: "S. Huang, ..., Zi Yin, et al. (with JHU & Amazon)"
+  venue: "WACV 2027 Under Review · arXiv:2601.04390"
+  role: "Co-First"
+  highlight:
+    zh: 与 JHU / Amazon 合作 · 微调 Qwen 打造可编辑科研图表自动生成智能体
+    en: With JHU & Amazon · Fine-tuned Qwen agent for editable scientific figure generation
+  links:
+    - label: "arXiv:2601.04390"
+      href: "https://arxiv.org/abs/2601.04390"
+
+- id: psychoanalytic-alignment-2023
+  status: preprint
+  lead: true
+  year: 2023
+  title: "Alignment Is Not Sufficient to Prevent Large Language Models from Generating Harmful Information: A Psychoanalytic Perspective"
+  authors: "Zi Yin, W. Ding, J. Liu"
+  venue: "arXiv:2311.08487, 2023"
+  role: "First Author"
+  highlight:
+    zh: 从精神分析视角审视大模型对齐机制的边界与深层风险
+    en: A psychoanalytic perspective on why surface alignment is insufficient for LLM safety
+  links:
+    - label: "arXiv:2311.08487"
+      href: "https://arxiv.org/abs/2311.08487"
+
+- id: stn-icnn-2021
+  status: published
+  lead: true
+  year: 2021
+  title: "End-to-End Face Parsing via Interlinked Convolutional Neural Networks"
+  authors: "Zi Yin, V. Yiu, X. Hu, L. Tang"
+  venue: "Cognitive Neurodynamics, 2021"
+  role: "First Author"
+  highlight:
+    zh: 清华计算机系合作 · 脑启发互联卷积网络与遮挡人脸解析
+    en: Tsinghua CS collaboration · Brain-inspired interlinked CNN for robust face parsing
+  links:
+    - label: "Code"
+      href: "https://github.com/aod321/STN-iCNN"
+
+- id: eccv-2026
+  status: published
+  lead: false
+  year: 2026
+  title: "Human-Level Accuracy, Non-Human Strategies: Revealing Model-Human Divergence in Video Physical Reasoning"
+  authors: "F. Li, S. Zheng, Zi Yin, J. Cui, L. Ji, J. Liu"
+  venue: "ECCV 2026 (Springer LNCS)"
+  highlight:
+    zh: 揭示视频模型与人类在物理推理底层策略上的显著分歧
+    en: Reveals fundamental divergence between video models and human physical reasoning strategies
+  links:
+    - label: "DOI"
+      href: "https://doi.org/10.1007/978-3-032-37132-4_5"
+
+- id: babyview-ccn2025
+  status: published
+  lead: false
+  year: 2025
+  title: "The BabyView Dataset: High-Resolution Egocentric Videos of Infants' and Young Children's Everyday Experiences"
+  authors: "B. L. Long, R. Z. Sparks, V. Xiang, S. Stojanov, Zi Yin, G. E. Keene, A. W. M. Tan, S. Y. Feng, A. Nag, C. Zhuang, V. A. Marchman, D. L. K. Yamins, M. C. Frank"
+  venue: "CCN 2025 Proceedings (with Stanford)"
+  highlight:
+    zh: 斯坦福合作 · 高清婴幼儿日常第一视角成长视频数据集
+    en: Stanford collaboration · High-resolution egocentric developmental video dataset
+  links:
+    - label: "OpenReview"
+      href: "https://openreview.net/forum?id=bbv4CA2noZ"
+    - label: "DOI"
+      href: "https://doi.org/10.32470/vbbjtb0"
+
+- id: llm-ei-2023
+  status: published
+  lead: false
+  year: 2023
+  title: "Emotional Intelligence of Large Language Models"
+  authors: "X. Wang, X. Li, Zi Yin, Y. Wu, J. Liu"
+  venue: "Journal of Pacific Rim Psychology, 2023"
+  highlight:
+    zh: 系统评估大语言模型情绪智力的心理学交叉研究
+    en: Systematic psychological evaluation of large language models' emotional intelligence
+  links:
+    - label: "DOI"
+      href: "https://doi.org/10.1177/18344909231213958"
+
+- id: brainana-2026
+  status: preprint
+  lead: false
+  year: 2026
+  title: "Brainana: An End-to-End Preprocessing Framework for Macaque Neuroimaging"
+  authors: "X. Liu, Y. Zhang, Zi Yin, et al."
+  venue: "Nature Methods Under Review · bioRxiv, 2026"
+  highlight:
+    zh: 端到端猕猴神经影像预处理框架（Nature Methods 在审）
+    en: End-to-end preprocessing framework for macaque neuroimaging (under review at Nature Methods)
+  links:
+    - label: "Code"
+      href: "https://github.com/xingyu-liu/brainana"
+
+- id: enactome-2026
+  status: preprint
+  lead: false
+  year: 2026
+  title: "ENACTOME: Enacting a Reference Cortical Connectome as an Intervention-Ready Experimental System"
+  authors: "J. Liu*, Y. Zhang*, Zi Yin, J. Liu#"
+  venue: "Under Review"
+  highlight:
+    zh: 将参考皮层连接组转化为可实时干预的实验系统
+    en: Enacting a reference cortical connectome as an intervention-ready experimental system
+  links: []
+
+- id: planar-pushing-2026
+  status: preprint
+  lead: false
+  year: 2026
+  title: "Adaptation and Probing Under Hidden Dynamics: Evidence from Planar Pushing"
+  authors: "F. Li, S. Zheng, Zi Yin"
+  venue: "ICLR 2027 Under Review"
+  highlight:
+    zh: 隐含物理动力学下的主动探测与适应机制研究
+    en: Active probing and adaptation under hidden physical dynamics
+  links: []
+
+- id: spatial-constraints-2026
+  status: preprint
+  lead: false
+  year: 2026
+  title: "Formalizing Spatial Constraints for Editable Pipeline Figure Generation"
+  authors: "S. Huang, Y. Zhou, Zi Yin, et al."
+  venue: "ACL ARR Under Review"
+  highlight:
+    zh: 面向可编辑流程图生成的空间约束形式化建模
+    en: Formalizing spatial constraints for editable pipeline figure generation
+  links: []
+
+- id: infant-vl-2025
+  status: preprint
+  lead: false
+  year: 2025
+  title: "Assessing the Alignment Between Infants' Visual and Linguistic Experience Using Multimodal Language Models"
+  authors: "A. W. M. Tan, ..., Zi Yin, et al."
+  venue: "arXiv:2511.18824, 2025 (with Stanford)"
+  highlight:
+    zh: 斯坦福合作 · 用多模态大模型评估婴幼儿视觉与语言经验的对齐
+    en: Stanford collaboration · Multimodal LM analysis of infants' visual and linguistic alignment
+  links:
+    - label: "arXiv:2511.18824"
+      href: "https://arxiv.org/abs/2511.18824"

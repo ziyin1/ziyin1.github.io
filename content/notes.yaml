@@ -1,0 +1,21 @@
+- id: beyond-sota
+  tag:
+    zh: 研究动机
+    en: Research Motivation
+  title:
+    zh: 宏观指标一致，不代表内部机制一致
+    en: Matching Accuracy Does Not Imply Matching Mechanisms
+  body:
+    zh: 硕士在计算机系做视觉模型时，一个反复出现的疑问是：只盯着基准测试上的准确率，是否足够理解智能的内部机制？后来我们在 ECCV 2026 的视频物理推理研究中看到，模型即使在准确率上接近人类，所依赖的底层策略依然与人类不同。这也是我转入认知科学、尝试把生物视觉约束引入具身系统的出发点。
+    en: While working on computer vision during my master's, a recurring question was whether matching benchmark accuracy really explains intelligence. In our ECCV 2026 study on video physical reasoning, models reached human-like accuracy using markedly non-human strategies—a central reason I moved toward cognitive science and biologically constrained embodied systems.
+
+- id: external-memory
+  tag:
+    zh: 心理学 × 编程助手
+    en: Psychology × Coding Assistants
+  title:
+    zh: 隐式行为信号、External Memory 与代码评估的两难
+    en: Implicit Signals, External Memory & Evaluating Code Reward Models
+  body:
+    zh: 在智谱实习期间，有两个问题给我留下很深的印象：一是与其通过昂贵的权重更新去迁就千差万别的个人编码风格，不如从“采纳/重写”等隐式交互信号中提取偏好，放到自动演化的 External Memory（广义 RAG）里动态注入；二是代码不同于开放闲聊，既有客观的语法与逻辑对错，又有主观的风格偏好，直接拿线上碎片行为划分测试集去评 Reward Model 很容易把噪声当真值。
+    en: "Two observations stood out during my coding-agent internship: first, rather than forcing individual coding styles into model weights, implicit accept/rewrite signals can populate an adaptive external memory; second, because code mixes objective correctness with subjective style, naive splits of noisy online user fragments fail as Reward Model benchmarks."

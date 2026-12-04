@@ -1,0 +1,232 @@
+- id: neuromouse
+  index: "01"
+  category:
+    zh: 博士学位论文核心 · 计算神经科学 × 具身导航
+    en: Ph.D. Dissertation Core · Computational Neuroscience × Embodied AI
+  title:
+    zh: 神经仿生视觉皮层的闭环导航与泛化研究
+    en: "Closed-Loop Navigation & Generalization with a Biological Visual Cortex"
+  status:
+    zh: 清华大学博士论文已完成（2026）· 两篇主论文整理中
+    en: Ph.D. Dissertation Completed (2026) · Two Manuscripts in Preparation
+  summary:
+    zh: 博士论文探讨生物视觉系统如何在与环境的闭环交互中支持空间导航与分布外泛化。为使大规模生物视觉皮层模型能够放进实时闭环实验，首先在系统侧构建了高精度 GPU 仿真算子；在此基础上，于虚拟 3D 导航与觅食任务中对比生物视觉与主流预训练视觉模型在未见路线上的零样本泛化表现，并分析背后的通路计算机制。
+    en: My doctoral dissertation investigates how biological visual pathways support closed-loop spatial navigation and out-of-distribution generalization. To run large-scale biological cortex models inside real-time embodied loops, I first built high-fidelity GPU simulation kernels, then compared biological vision against pretrained vision models on unseen routes and analyzed the underlying pathway mechanisms.
+  highlights:
+    - zh: "研究主线：从“宏观行为一致不代表内部机制一致”出发，将完整小鼠初级视觉皮层（V1）生物连接结构直接接入闭环运动控制，检验进化形成的结构偏置对小样本与分布外泛化的作用。"
+      en: "Core research question: motivated by the gap between behavioral accuracy and internal mechanisms, I embedded a biological mouse V1 connectome directly into closed-loop navigation to test how evolutionary structural biases support generalization."
+    - zh: "下方展示两份研究预览：闭环迷宫导航演示视频，以及常见路线（分布内）与少见路线（分布外）上与 ResNet-18 / CLIP ViT 的完成率对比。其余机制分析与完整实验将在预印本公开后同步更新。"
+      en: "Below are two preview visuals: a closed-loop maze navigation demo and completion-rate comparisons against ResNet-18 and CLIP ViT on seen vs. unseen routes. Full mechanistic analyses will be posted upon preprint release."
+  metrics:
+    - "Ph.D. Dissertation (2026)"
+    - "Two Manuscripts in Prep"
+  tags: ["Computational Neuroscience", "CUDA", "JAX", "Embodied Navigation"]
+  links: []
+  thumbnail: /assets/neuromouse/ood_barchart.png
+  media:
+    - type: video
+      src: /assets/neuromouse/maze_demo.mp4
+      caption:
+        zh: 闭环迷宫导航演示（预览）。
+        en: Closed-loop maze navigation demo (preview).
+    - type: image
+      src: /assets/neuromouse/ood_barchart.png
+      caption:
+        zh: 常见路线（分布内）与少见路线（分布外零样本泛化）的完整路线完成率对比。
+        en: Full-route completion rates on seen (in-distribution) vs. unseen (zero-shot OOD) routes.
+
+- id: tako-safety
+  index: "02"
+  category:
+    zh: 具身安全 · 机器人策略鲁棒性
+    en: Embodied AI Safety · Diffusion Policy Robustness
+  title:
+    zh: TAKO：面向机器人扩散策略的测试时实时接管接口
+    en: "TAKO: Test-time Adversarial Takeover against Robotic Diffusion Policies"
+  status:
+    zh: 项目负责人 / 共同一作 · arXiv:2606.10371 · ICLR 2027 在投
+    en: Project Lead / Co-First · arXiv:2606.10371 · Under Review
+  summary:
+    zh: 扩散策略正在成为机器人控制的主流方案，但它在测试时的视觉安全边界还不清楚。TAKO 研究了如何在不修改冻结策略权重的前提下，仅通过切换极少数通用视觉扰动，在连续控制任务中实现对机器人策略的实时接管与引导。
+    en: Diffusion policies are increasingly deployed for visuomotor control, yet their test-time safety boundaries remain underexplored. TAKO studies real-time adversarial takeover of frozen robotic diffusion policies using a small set of universal visual perturbations.
+  highlights:
+    - zh: "覆盖仿真与真机多任务：在 PushT、无人机、仿真导航与真机导航四类任务、多种视觉编码器及扩散/流匹配推理框架上完成了系统验证。"
+      en: "Evaluated across four sim and real-world tasks (PushT, drone, sim navigation, real-robot navigation), multiple visual encoders, and diffusion/flow-matching policies."
+    - zh: "实时低延迟切换：通过预计算的少量通用方向扰动组合，支持操作者在推理阶段实时接管并引导机器人动作。"
+      en: "Real-time steering via switching a compact set of universal perturbations without modifying frozen policy weights."
+  metrics:
+    - "Project Lead & Co-First"
+    - "arXiv:2606.10371"
+    - "4 Sim & Real Tasks"
+  tags: ["Embodied Safety", "Diffusion Policy", "Adversarial Robustness"]
+  links:
+    - label: "Website"
+      href: "https://tako-attack.github.io/"
+    - label: "arXiv:2606.10371"
+      href: "https://arxiv.org/abs/2606.10371"
+  thumbnail: /assets/tako/thumb.jpg
+  thumbnailVideo: /assets/tako/RealNav_attack.mp4
+  media:
+    - type: video
+      src: /assets/tako/RealNav_attack.mp4
+      caption:
+        zh: 真机导航实时接管演示：不修改冻结的扩散策略权重，在推理时切换通用视觉扰动即可实时引导真机转向。
+        en: "Real-robot navigation takeover demo: steering a frozen diffusion policy in real time by switching universal visual perturbations."
+    - type: video
+      src: /assets/tako/Drone_attack.mp4
+      caption:
+        zh: 无人机控制任务中的测试时实时接管演示。
+        en: Test-time real-time takeover demonstration on drone control.
+    - type: video
+      src: /assets/tako/pushT_attack.mp4
+      caption:
+        zh: PushT 基准任务上的实时对抗接管演示。
+        en: Real-time adversarial takeover demonstration on the PushT benchmark.
+
+- id: rapid-embodied
+  index: "03"
+  category:
+    zh: 机器人系统 · 软硬一体研究平台
+    en: Robotics · Hardware-Software Co-Design
+  title:
+    zh: RAPID 与 FeasibleCap：模块化机器人迭代平台与野外示教采集
+    en: "RAPID & FeasibleCap: Modular Robotics Platform & In-the-Wild Data Collection"
+  status:
+    zh: 一作 · RSS 2026 Workshop · arXiv:2602.06653 / 2603.07580
+    en: First Author · RSS 2026 Workshop · arXiv:2602.06653 / 2603.07580
+  summary:
+    zh: 具身智能实验经常卡在硬件改造慢和野外采数不可行两个瓶颈上。作为 RAPID 项目发起人，我提出核心设计理念，独立完成了从机械结构、底层硬件驱动、轻量通信中间件到数据管线的全栈实现及论文整体框架；延伸工作 FeasibleCap 则面向野外手持示教采集提供实时具身可行性约束引导。
+    en: Embodied AI research is frequently bottlenecked by slow hardware iteration and infeasible in-the-wild demonstrations. As project initiator of RAPID, I conceived the core design, built the full hardware/driver/middleware/data stack, and shaped the paper framing; the companion work FeasibleCap adds real-time embodiment constraint guidance during in-the-wild demonstration capture.
+  highlights:
+    - zh: "热插拔与硬件掩码机制（RAPID）：基于轻量 ZeroConf 服务发现与 ZeroMQ 中间件统一多模态传感与执行接口，传感器热插拔后自动更新硬件掩码并接入 Masked Diffusion Policy，数据格式原生兼容 LeRobot。"
+      en: "Hot-plug & hardware masking (RAPID): lightweight ZeroConf discovery + ZeroMQ middleware updates hardware masks automatically on sensor hot-plug for Masked Diffusion Policies, with native LeRobot logging."
+    - zh: "自研底层机电支撑：围绕小型机械臂与灵巧操作实验，完成了无刷电机绕制、FOC 驱动板、CAN 关节模组设计与多构型真机搭建，跑通主从遥操作与模仿学习闭环。"
+      en: "Custom mechatronics: developed custom brushless motors, FOC driver boards, CAN joint modules, and multiple robot morphologies with teleoperation and imitation learning loops."
+    - zh: "野外采集约束引导（FeasibleCap）：针对真实环境手持采数常超出目标机器人运动学边界的问题，提供实时可行性反馈，提升采集数据的训练可用率。"
+      en: "FeasibleCap: provides real-time kinematic and embodiment feasibility feedback during in-the-wild demonstration capture."
+  metrics:
+    - "First Author"
+    - "RSS 2026 Workshop"
+    - "arXiv:2602.06653 / 2603.07580"
+  tags: ["RAPID", "FeasibleCap", "Robotics", "FOC / CAN", "LeRobot"]
+  links:
+    - label: "Website"
+      href: "https://rapid-kit.github.io/"
+    - label: "RAPID Repo"
+      href: "https://github.com/aod321/rapid"
+    - label: "FeasibleCap"
+      href: "https://arxiv.org/abs/2603.07580"
+  thumbnail: /assets/rapid/fusion360_poster.jpg
+  thumbnailVideo: /assets/rapid/fusion360_assembly.mp4
+  media:
+    - type: video
+      src: /assets/rapid/fusion360_assembly.mp4
+      caption:
+        zh: Fusion 360 模块化装配演示：展示不同夹爪、腕部相机与触觉传感器的快速可重构组合。
+        en: "Fusion 360 modular assembly animation: rapid reconfiguration across grippers, wrist cameras, and tactile sensors."
+    - type: video
+      src: /assets/rapid/hotplug.mp4
+      caption:
+        zh: 传感器热插拔与自动配置演示：模块接入后系统自动识别并切换对应通道与参数。
+        en: "Hot-plug sensor auto-configuration demo: newly attached modules are automatically discovered and configured."
+    - type: video
+      src: /assets/rapid/deployment.mp4
+      caption:
+        zh: 真机部署演示：从模块化硬件组装、示教采集到真机策略执行的完整闭环。
+        en: Real-robot deployment demo closing the loop from modular hardware assembly and data collection to policy execution.
+    - type: image
+      src: /assets/rapid/hot_plot.jpg
+      caption:
+        zh: RAPID 模块化结构、轻量中间件与热插拔硬件掩码设计概览。
+        en: Overview of RAPID modular hardware, lightweight middleware, and hot-plug masking architecture.
+
+- id: xland-coevo
+  index: "04"
+  category:
+    zh: 开放世界仿真 · 强化学习与协同演化
+    en: Open-Ended RL · Simulation & Co-Evolution
+  title:
+    zh: 复现 DeepMind XLand 协同演化与 Unity3D dm_env_rpc 仿真平台
+    en: "Replicating DeepMind XLand Co-Evolution & Unity3D dm_env_rpc Server"
+  status:
+    zh: 2021 – 2023 · 开源实现
+    en: 2021 – 2023 · Open-Source Implementation
+  summary:
+    zh: 围绕“开放世界中智能体与环境如何协同演化出通用能力”的问题，复现了 DeepMind 论文《Open-Ended Learning Leads to Generally Capable Agents》（XLand）与《Using Unity to Help Solve Intelligence》的核心仿真基础设施：从零在 Unity3D 中实现支持多世界、多智能体的 dm_env_rpc 服务端，并结合波函数坍缩（WFC）程序化地形生成接入 Ray RLlib / PPO 训练。
+    en: To study how general capabilities emerge from open-ended learning, I independently replicated the core simulation infrastructure of DeepMind's XLand and Unity dm_env_rpc papers—implementing a multi-world, multi-agent Unity3D gRPC server paired with Wave Function Collapse procedural terrain generation and Ray RLlib / PPO training.
+  highlights:
+    - zh: "Unity3D dm_env_rpc 服务端（GRPCServer）：独立实现多世界、多智能体的 gRPC/Protobuf 仿真服务端，单实例吞吐量对齐论文指标，并通过官方协议合规测试；开发期间曾与原作者 Tom Ward 交流并获得帮助。"
+      en: "Unity3D dm_env_rpc server (GRPCServer): built a multi-world, multi-agent gRPC/Protobuf server matching published single-instance throughput and passing compliance checks, with helpful correspondence from paper author Tom Ward."
+    - zh: "程序化世界与协同演化（AgentEnvCoEvolution & xland_fastwfc）：封装 C++/pybind11 版 FastWFC 动态生成 3D 地形与迷宫，构建智能体策略与环境难度的协同演化训练环，接入 Ray RLlib 与 Stable-Baselines3。"
+      en: "Procedural worlds & co-evolution (AgentEnvCoEvolution & xland_fastwfc): wrapped C++/pybind11 FastWFC for 3D terrain generation and wired agent-environment co-evolution loops into Ray RLlib and Stable-Baselines3."
+    - zh: "延续为博士论文仿真底座：该套 Unity3D—Python 实时交互与程序化地图引擎后续也直接支撑了博士期间的 3D 具身导航与认知实验。"
+      en: "Foundation for later research: this Unity3D–Python real-time simulation and procedural-world engine later served as the simulator backbone for my doctoral 3D navigation studies."
+  metrics:
+    - "dm_env_rpc Server"
+    - "Multi-World / Multi-Agent"
+    - "FastWFC + Ray RLlib"
+  tags: ["Unity3D", "gRPC / dm_env_rpc", "XLand", "WFC", "Ray RLlib", "PPO"]
+  links:
+    - label: "AgentEnvCoEvolution"
+      href: "https://github.com/aod321/AgentEnvCoEvolution"
+    - label: "GRPCServer"
+      href: "https://github.com/aod321/GRPCServer"
+    - label: "xland_fastwfc"
+      href: "https://github.com/aod321/xland_fastwfc"
+  thumbnail: /assets/xland/coevo.gif
+  media:
+    - type: image
+      src: /assets/xland/coevo.gif
+      caption:
+        zh: 智能体—环境协同演化演示：基于 WFC 程序化生成的 3D 地形与多智能体动态交互。
+        en: Agent-environment co-evolution demo in procedurally generated 3D WFC terrain.
+    - type: video
+      src: /assets/xland/multi_world.mp4
+      caption:
+        zh: 多世界、多智能体并行仿真演示：Python 侧通过 dm_env_rpc 实时驱动多个 Unity3D 场景。
+        en: Multi-world, multi-agent parallel simulation driven from Python via dm_env_rpc.
+    - type: video
+      src: /assets/xland/multi_agent.mp4
+      caption:
+        zh: 单世界多智能体控制与观测同步演示。
+        en: Multi-agent control and observation synchronization inside Unity3D.
+    - type: image
+      src: /assets/xland/framework.jpg
+      caption:
+        zh: Python（PyTorch / RLlib / 人工手柄）与 Unity3D（C#）之间基于 gRPC / Protobuf 的通信架构示意。
+        en: gRPC / Protobuf architecture bridging Python (PyTorch / RLlib / human input) and Unity3D (C#).
+
+- id: hpc-infra
+  index: "05"
+  category:
+    zh: 计算系统 · 科研算力基础设施
+    en: Systems & Infrastructure · Lab HPC Backbone
+  title:
+    zh: 实验室多节点 GPU 集群架构与底层系统定制
+    en: "Multi-Node GPU Cluster Architecture & Systems Engineering"
+  status:
+    zh: 2021 起持续运行
+    en: In Production Since 2021
+  summary:
+    zh: 为支持实验室的大规模视觉、强化学习与大模型研究，从零参与并负责搭建了包含 30 余台设备（含 100 张 NVIDIA A40）的计算与存储基础设施，覆盖网络互联、分布式存储、容器化多用户调度，以及后续内核与推理引擎层的维护定制。
+    en: To support large-scale vision, RL, and LLM experiments in a cognitive-science lab, I architected and maintained 30+ compute/storage/network servers (including 100 NVIDIA A40 GPUs), covering InfiniBand/NVLink networking, BeeGFS distributed storage, multi-tenant containers, and kernel/inference customization.
+  highlights:
+    - zh: "网络与存储：部署 InfiniBand 与 NVLink 互联及 BeeGFS 分布式文件系统，并为新版 Linux 内核维护 BeeGFS 客户端模块适配补丁。"
+      en: "Networking & storage: deployed InfiniBand/NVLink interconnects and BeeGFS distributed storage, maintaining client kernel-module patches across Linux kernel upgrades."
+    - zh: "多用户容器调度：搭建了基于 Kubernetes 以及 Slurm + Singularity 两套容器化计算平台，支持 MPI 与 Ray 分布式训练。"
+      en: "Multi-tenant scheduling: built both Kubernetes and Slurm + Singularity containerized workflows supporting MPI and Ray."
+    - zh: "推理与算子底层：基于集群维护经验深入研究了 vLLM 调度与显存机制，并针对 GPU 存储层级编写过定制计算内核。"
+      en: "Inference & GPU systems: customized vLLM scheduling/memory internals and developed custom GPU compute kernels."
+  metrics:
+    - "30+ Nodes / 100× A40"
+    - "IB + NVLink + BeeGFS"
+    - "K8s & Slurm"
+  tags: ["HPC", "InfiniBand", "BeeGFS", "Kubernetes", "Slurm", "vLLM", "Linux"]
+  links: []
+  thumbnail: /assets/hpc/architecture.svg
+  media:
+    - type: image
+      src: /assets/hpc/architecture.svg
+      caption:
+        zh: 实验室多节点 GPU 集群四层系统架构：物理节点、IB/NVLink 与 BeeGFS、K8s/Slurm 双容器调度及上层推理/训练负载。
+        en: Four-layer architecture of the lab's multi-node GPU cluster from physical servers and IB/BeeGFS to K8s/Slurm and serving workloads.

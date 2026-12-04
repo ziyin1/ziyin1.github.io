@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="Lab Multi-Node GPU Cluster Architecture">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: #fafafa; stroke: #d4d4d8; stroke-width: 1.25; rx: 6; }
+      .box-accent { fill: #fdf4ff; stroke: #b509ac; stroke-width: 1.4; rx: 6; }
+      .box-dark { fill: #f4f4f5; stroke: #a1a1aa; stroke-width: 1.25; rx: 6; }
+      .title { font-family: "Roboto", "Noto Sans SC", -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #18181b; }
+      .sub { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11.5px; fill: #52525b; }
+      .kicker { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 10.5px; font-weight: 500; fill: #b509ac; letter-spacing: 0.06em; }
+      .header-title { font-family: "Roboto", "Noto Sans SC", -apple-system, sans-serif; font-size: 16px; font-weight: 600; fill: #18181b; }
+      .header-sub { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11.5px; fill: #71717a; }
+      .conn { stroke: #a1a1aa; stroke-width: 1.25; fill: none; }
+      .conn-dashed { stroke: #b509ac; stroke-width: 1.25; stroke-dasharray: 4 3; fill: none; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="920" height="420" />
+
+  <!-- Header -->
+  <text x="36" y="38" class="header-title">Multi-Node GPU Cluster &amp; Systems Stack</text>
+  <text x="36" y="57" class="header-sub">30+ Servers · 100× NVIDIA A40 · InfiniBand / NVLink · BeeGFS · K8s &amp; Slurm</text>
+  <line x1="36" y1="72" x2="884" y2="72" stroke="#e4e4e7" stroke-width="1" />
+
+  <!-- Layer 4: Workloads & Serving (Top) -->
+  <text x="36" y="96" class="kicker">LAYER 04 · RESEARCH WORKLOADS &amp; ENGINE CUSTOMIZATION</text>
+  <rect x="36" y="106" width="268" height="62" class="box-accent" />
+  <text x="54" y="131" class="title">vLLM &amp; Custom CUDA Kernels</text>
+  <text x="54" y="151" class="sub">Serving Scheduler · Memory Optimization</text>
+
+  <rect x="326" y="106" width="268" height="62" class="box" />
+  <text x="344" y="131" class="title">Distributed RL &amp; VLA Training</text>
+  <text x="344" y="151" class="sub">Ray · OpenMPI · Multi-Node DDP</text>
+
+  <rect x="616" y="106" width="268" height="62" class="box" />
+  <text x="634" y="131" class="title">Embodied Sim &amp; Bio-Vision</text>
+  <text x="634" y="151" class="sub">Unity3D gRPC · JAX / Spiking Nets</text>
+
+  <!-- Connectors 4 -> 3 -->
+  <line x1="170" y1="168" x2="170" y2="196" class="conn" />
+  <line x1="460" y1="168" x2="460" y2="196" class="conn" />
+  <line x1="750" y1="168" x2="750" y2="196" class="conn" />
+
+  <!-- Layer 3: Multi-Tenant Orchestration -->
+  <text x="36" y="191" class="kicker">LAYER 03 · CONTAINERIZED ORCHESTRATION (DUAL-STACK)</text>
+  <rect x="36" y="200" width="412" height="58" class="box" />
+  <text x="54" y="224" class="title">Kubernetes Container Platform</text>
+  <text x="54" y="243" class="sub">On-Demand GPU Workspaces · Quota &amp; Isolation</text>
+
+  <rect x="472" y="200" width="412" height="58" class="box" />
+  <text x="490" y="224" class="title">Slurm + Singularity HPC Queue</text>
+  <text x="490" y="243" class="sub">Batch Training · MPI / Multi-Node Jobs</text>
+
+  <!-- Connectors 3 -> 2 -->
+  <line x1="242" y1="258" x2="242" y2="286" class="conn" />
+  <line x1="678" y1="258" x2="678" y2="286" class="conn" />
+
+  <!-- Layer 2: Fabric & Distributed Storage -->
+  <text x="36" y="281" class="kicker">LAYER 02 · HIGH-SPEED INTERCONNECT &amp; KERNEL-PATCHED STORAGE</text>
+  <rect x="36" y="290" width="412" height="54" class="box-dark" />
+  <text x="54" y="313" class="title">InfiniBand + NVLink Fabric</text>
+  <text x="54" y="331" class="sub">RDMA All-Reduce · High-Throughput Node Mesh</text>
+
+  <rect x="472" y="290" width="412" height="54" class="box-dark" />
+  <text x="490" y="313" class="title">BeeGFS Distributed Storage</text>
+  <text x="490" y="331" class="sub">Parallel FS · Custom Linux Kernel Client Patches</text>
+
+  <!-- Connectors 2 -> 1 -->
+  <line x1="242" y1="344" x2="242" y2="366" class="conn-dashed" />
+  <line x1="678" y1="344" x2="678" y2="366" class="conn-dashed" />
+
+  <!-- Layer 1: Bare Metal -->
+  <rect x="36" y="366" width="848" height="38" class="box" />
+  <text x="54" y="389" class="title">Physical Infrastructure</text>
+  <text x="232" y="389" class="sub">30+ Compute / Storage / Network Servers  ·  100× NVIDIA A40 GPUs  ·  End-to-End Rack &amp; Power Setup</text>
+</svg>

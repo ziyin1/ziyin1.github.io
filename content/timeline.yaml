@@ -1,0 +1,95 @@
+- id: thu-phd
+  type: education
+  period: "2021.09 – 2026.12"
+  org:
+    zh: 清华大学
+    en: Tsinghua University
+  role:
+    zh: 心理与认知科学系 · 博士（导师：刘嘉）
+    en: "Ph.D., Department of Psychological & Cognitive Sciences (Advisor: Prof. Jia Liu)"
+  location:
+    zh: 北京
+    en: Beijing, China
+  summary:
+    zh: 研究涵盖生物视觉皮层 GPU 仿真与闭环导航、实验室 GPU 集群建设、模块化机器人平台 RAPID、具身安全与认知评测。
+    en: Research spanning GPU simulation of biological visual cortex, lab HPC infrastructure, RAPID modular robotics, embodied safety, and cognitive evaluation.
+
+- id: stanford-visiting
+  type: education
+  period: "2024.02 – 2024.08"
+  org:
+    zh: 斯坦福大学
+    en: Stanford University
+  role:
+    zh: 心理系 LangCog Lab · 访问学生研究员（Visiting Student Researcher，导师：Michael C. Frank）
+    en: "Visiting Student Researcher (VSR), LangCog Lab (Advisor: Prof. Michael C. Frank)"
+  location:
+    zh: 美国 · 加州
+    en: Stanford, CA, USA
+  summary:
+    zh: 参与 BabyView 高清婴幼儿第一视角日常视频数据集建设（CCN 2025），并合作开展基于多模态大模型的婴幼儿视觉与语言经验对齐研究（arXiv:2511.18824）。
+    en: Contributed to the BabyView high-resolution infant egocentric video dataset (CCN 2025) and multimodal alignment analysis of infants' visual and linguistic experience (arXiv:2511.18824).
+
+- id: zhipu-intern
+  type: industry
+  period: "2023.12 – 2024.02"
+  org:
+    zh: 智谱 AI
+    en: Zhipu AI
+  role:
+    zh: 编程智能体组（CodeGeeX）· 算法研究实习生
+    en: Research Intern, Coding Agent Team (CodeGeeX)
+  location:
+    zh: 北京
+    en: Beijing, China
+  summary:
+    zh: 将信息论与心理学隐式反馈测量引入代码补全助手，提出以 RAG 作为 External Memory 建模用户偏好，并系统设计面向代码生成场景的 Reward Model 质量评估框架。
+    en: Applied information theory and implicit behavioral signals to personalized code completion, framed RAG as external memory, and designed a structured Reward Model evaluation framework for code generation.
+
+- id: bfu-thu-master
+  type: education
+  period: "2018.09 – 2021.06"
+  org:
+    zh: 北京林业大学 · 清华大学计算机系（交换）
+    en: Beijing Forestry University · Tsinghua CS (Exchange)
+  role:
+    zh: 车辆工程硕士；清华脑与智能实验室胡晓林课题组交换生、留学生组负责人
+    en: M.Eng. in Vehicle Engineering; Visiting Graduate Student & International Team Lead at Tsinghua CS / THBI (Prof. Xiaolin Hu)
+  location:
+    zh: 北京
+    en: Beijing, China
+  summary:
+    zh: 在清华计算机系做脑启发视觉与自动驾驶人脸解析（一作发 Cognitive Neurodynamics）；在北林带队造出 3D 点云 SLAM 履带测绘机器人获全国第一名，获研究生国家奖学金。
+    en: Researched brain-inspired vision & occluded face parsing at Tsinghua CS (Cognitive Neurodynamics, 1st author); led a 3D SLAM mapping robot to 1st Place nationally; awarded Graduate National Scholarship.
+
+- id: tanway-intern
+  type: industry
+  period: "2018.09 – 2019.01"
+  org:
+    zh: 探维科技（Tsinghua Tanway）
+    en: Tsinghua Tanway Co., Ltd.
+  role:
+    zh: 激光雷达硬件部 · 研发实习生
+    en: R&D Intern, LiDAR Hardware Department
+  location:
+    zh: 北京
+    en: Beijing, China
+  summary:
+    zh: 覆盖电源与电机驱动硬件设计、APD 的 FPGA 驱动开发、16 线激光雷达 C++ SDK 与 ROS 雷达仿真器。
+    en: Built power & motor driver circuits, FPGA drivers for APDs, a C++ SDK for 16-beam LiDAR, and a ROS LiDAR simulator.
+
+- id: cumt-bachelor
+  type: education
+  period: "2014.09 – 2018.06"
+  org:
+    zh: 中国矿业大学
+    en: China University of Mining and Technology
+  role:
+    zh: 电子信息工程 · 工学学士
+    en: B.Eng. in Electronic Information Engineering
+  location:
+    zh: 江苏 · 徐州
+    en: Xuzhou, China
+  summary:
+    zh: 创办「开源软硬件创客空间」与「自动驾驶与智能硬件实验室」并任负责人；多次获电子设计、智能车、软硬件与数学建模一等奖；用 C++ 交叉编译 MobileNet 上 ARM 造出校园无人车。
+    en: Founded and chaired two student hardware/AI labs; won multiple first prizes in electronics, intelligent vehicles, and mathematical modeling; built an ARM-deployed campus self-driving car.

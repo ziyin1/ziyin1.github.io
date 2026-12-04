@@ -1,0 +1,26 @@
+awards:
+  - year: "2021"
+    title:
+      zh: 研究生国家奖学金
+      en: National Scholarship for Graduate Students
+  - year: "2019"
+    title:
+      zh: 全国林业和草原机器人大赛 第一名（国家林草局主办）
+      en: 1st Place, National Forestry & Grassland Robot Competition
+  - year: "2016–2018"
+    title:
+      zh: 电子设计、智能车、计算机软硬件竞赛多项一等奖
+      en: Multiple First Prizes in Electronics Design, Intelligent Car & Hardware/Software Contests
+  - year: "2016"
+    title:
+      zh: APMCM 亚太地区大学生数学建模竞赛 一等奖
+      en: First Prize, Asia and Pacific Mathematical Contest in Modeling (APMCM)
+
+founding:
+  - period: "2016 – 2018"
+    title:
+      zh: 中国矿业大学 · 开源软硬件创客空间 / 自动驾驶与智能硬件实验室（创办人、负责人）
+      en: Founder & Chair, Open Source Maker Space & Self-Driving Hardware Lab (CUMT)
+    detail:
+      zh: 本科期间发起并负责两个学生技术社团与实验空间，组织软硬件与无人车竞赛项目。
+      en: Initiated and chaired two student hardware and autonomous-vehicle labs during undergraduate studies.
