@@ -140,13 +140,13 @@
   items:
     - id: xland-dmenvrpc
       title:
-        zh: Unity3D dm_env_rpc 服务端与智能体—环境协同演化复现
-        en: Unity3D dm_env_rpc Server & Agent-Environment Co-Evolution
+        zh: AgentEnvCoEvolution：自我进化具身智能协同演化与 Unity3D 仿真平台
+        en: "AgentEnvCoEvolution: Self-Evolving Co-Evolution & Unity3D Simulation Platform"
       period: "2021 – 2023"
       summary:
-        zh: 在 Unity3D 中独立实现 DeepMind 论文所述的 dm_env_rpc 多世界多智能体服务端（性能对齐论文单实例指标），结合 WFC 程序化地图生成复现 XLand 协同演化流程并接入 Ray RLlib / PPO。
-        en: Independently reimplemented DeepMind's multi-world, multi-agent Unity3D dm_env_rpc server (matching published throughput) and WFC-based XLand co-evolution with Ray RLlib/PPO.
-      tags: ["Unity3D", "gRPC / dm_env_rpc", "XLand", "WFC", "Ray RLlib"]
+        zh: 受 DeepMind 开放式学习启发，面向自我进化具身智能体的早期探索：在 Unity3D 中独立实现兼容 dm_env_rpc 协议的多世界多智能体服务端（吞吐对齐公开指标），自主设计基于 WFC 地形联合变异的智能体—环境协同演化闭环并接入 Ray RLlib / PPO。
+        en: An early exploration of self-evolving embodied agents inspired by DeepMind's open-ended learning—built a multi-world, multi-agent Unity3D dm_env_rpc server (matching published throughput) and designed a joint WFC terrain-mutation co-evolution loop with Ray RLlib/PPO.
+      tags: ["Self-Evolving AI", "Unity3D", "dm_env_rpc", "WFC", "Ray RLlib"]
       links:
         - label: "AgentEnvCoEvolution"
           href: "https://github.com/aod321/AgentEnvCoEvolution"

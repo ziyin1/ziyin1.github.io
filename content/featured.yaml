@@ -143,29 +143,29 @@
 - id: xland-coevo
   index: "04"
   category:
-    zh: 开放世界仿真 · 强化学习与协同演化
-    en: Open-Ended RL · Simulation & Co-Evolution
+    zh: 开放世界仿真 · 自我进化具身智能探索
+    en: Open-Ended Simulation · Early Self-Evolving Embodied AI
   title:
-    zh: 复现 DeepMind XLand 协同演化与 Unity3D dm_env_rpc 仿真平台
-    en: "Replicating DeepMind XLand Co-Evolution & Unity3D dm_env_rpc Server"
+    zh: AgentEnvCoEvolution：面向自我进化具身智能的开放世界协同演化平台
+    en: "AgentEnvCoEvolution: Open-World Co-Evolution Platform for Self-Evolving Embodied Agents"
   status:
     zh: 2021 – 2023 · 开源实现
     en: 2021 – 2023 · Open-Source Implementation
   summary:
-    zh: 围绕“开放世界中智能体与环境如何协同演化出通用能力”的问题，复现了 DeepMind 论文《Open-Ended Learning Leads to Generally Capable Agents》（XLand）与《Using Unity to Help Solve Intelligence》的核心仿真基础设施：从零在 Unity3D 中实现支持多世界、多智能体的 dm_env_rpc 服务端，并结合波函数坍缩（WFC）程序化地形生成接入 Ray RLlib / PPO 训练。
-    en: To study how general capabilities emerge from open-ended learning, I independently replicated the core simulation infrastructure of DeepMind's XLand and Unity dm_env_rpc papers—implementing a multi-world, multi-agent Unity3D gRPC server paired with Wave Function Collapse procedural terrain generation and Ray RLlib / PPO training.
+    zh: 围绕“如何让具身智能体在开放世界中自我进化”的问题，受 DeepMind 开放式学习理念启发，自主构建了一套早期自我进化具身智能实验平台：从零在 Unity3D 中实现兼容 dm_env_rpc 协议的多世界、多智能体仿真服务端，并自主设计基于波函数坍缩（WFC）地形联合变异的智能体—环境协同演化训练环，接入 Ray RLlib / PPO，让策略能力与 3D 物理环境复杂度同步演化。
+    en: Exploring how embodied agents can self-evolve in open worlds, I built an early self-evolving embodied AI platform inspired by DeepMind's open-ended learning paradigm—implementing a multi-world, multi-agent Unity3D simulation server compatible with dm_env_rpc from scratch, and designing an agent–environment co-evolution loop driven by joint Wave Function Collapse (WFC) terrain mutation and Ray RLlib / PPO so policies and 3D environments evolve together.
   highlights:
-    - zh: "Unity3D dm_env_rpc 服务端（GRPCServer）：独立实现多世界、多智能体的 gRPC/Protobuf 仿真服务端，单实例吞吐量对齐论文指标，并通过官方协议合规测试；开发期间曾与原作者 Tom Ward 交流并获得帮助。"
-      en: "Unity3D dm_env_rpc server (GRPCServer): built a multi-world, multi-agent gRPC/Protobuf server matching published single-instance throughput and passing compliance checks, with helpful correspondence from paper author Tom Ward."
-    - zh: "程序化世界与协同演化（AgentEnvCoEvolution & xland_fastwfc）：封装 C++/pybind11 版 FastWFC 动态生成 3D 地形与迷宫，构建智能体策略与环境难度的协同演化训练环，接入 Ray RLlib 与 Stable-Baselines3。"
-      en: "Procedural worlds & co-evolution (AgentEnvCoEvolution & xland_fastwfc): wrapped C++/pybind11 FastWFC for 3D terrain generation and wired agent-environment co-evolution loops into Ray RLlib and Stable-Baselines3."
+    - zh: "Unity3D dm_env_rpc 服务端（GRPCServer）：独立实现兼容 dm_env_rpc 协议的多世界、多智能体 gRPC/Protobuf 仿真服务端，单实例吞吐量对齐公开指标并通过官方协议合规测试；开发期间曾与协议作者 Tom Ward 交流并获得帮助。"
+      en: "Unity3D dm_env_rpc server (GRPCServer): independently built a multi-world, multi-agent gRPC/Protobuf server compatible with dm_env_rpc, matching published single-instance throughput and passing compliance checks, with helpful correspondence from protocol author Tom Ward."
+    - zh: "早期自我进化具身探索（AgentEnvCoEvolution & xland_fastwfc）：封装 C++/pybind11 版 FastWFC 实现 3D 地形与迷宫的联合变异（Joint WFC Mutation），自主设计智能体策略与环境难度的协同演化闭环并接入 Ray RLlib 与 Stable-Baselines3，探索不依赖人工课程的自主能力涌现。"
+      en: "Early self-evolving embodied exploration (AgentEnvCoEvolution & xland_fastwfc): wrapped C++/pybind11 FastWFC for joint 3D terrain mutation, designing an agent–environment co-evolution loop with Ray RLlib and Stable-Baselines3 to explore autonomous capability emergence without hand-crafted curricula."
     - zh: "延续为博士论文仿真底座：该套 Unity3D—Python 实时交互与程序化地图引擎后续也直接支撑了博士期间的 3D 具身导航与认知实验。"
       en: "Foundation for later research: this Unity3D–Python real-time simulation and procedural-world engine later served as the simulator backbone for my doctoral 3D navigation studies."
   metrics:
+    - "Self-Evolving Co-Evo"
     - "dm_env_rpc Server"
-    - "Multi-World / Multi-Agent"
-    - "FastWFC + Ray RLlib"
-  tags: ["Unity3D", "gRPC / dm_env_rpc", "XLand", "WFC", "Ray RLlib", "PPO"]
+    - "Joint WFC + RLlib"
+  tags: ["Self-Evolving AI", "Co-Evolution", "Unity3D", "dm_env_rpc", "WFC", "Ray RLlib"]
   links:
     - label: "AgentEnvCoEvolution"
       href: "https://github.com/aod321/AgentEnvCoEvolution"
